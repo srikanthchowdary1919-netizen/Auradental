@@ -1,0 +1,21 @@
+{
+  "name": "aura-dental-clinic",
+  "version": "1.0.0",
+  "description": "AURA Dental Clinic website with Vercel Speed Insights integration",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "preview": "npx serve ."
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.0"
+  },
+  "keywords": [
+    "dental",
+    "clinic",
+    "vercel",
+    "speed-insights"
+  ],
+  "author": "",
+  "license": "ISC"
+}
