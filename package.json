@@ -1,0 +1,24 @@
+{
+  "name": "aura-dental-clinic",
+  "version": "1.0.0",
+  "description": "AURA Dental Clinic website with Vercel Speed Insights",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/srikanthchowdary1919-netizen/Auradental.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/srikanthchowdary1919-netizen/Auradental/issues"
+  },
+  "homepage": "https://github.com/srikanthchowdary1919-netizen/Auradental#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
